@@ -15,6 +15,7 @@ dist/
 *.keystore
 
 # Local tool state
+CLAUDE.md
 .omc/
 .claude/settings.local.json
 .agent
