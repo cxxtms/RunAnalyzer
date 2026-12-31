@@ -23,7 +23,7 @@ The tools are read-only. No assistant can change or delete anything.
 
 ## 1. Deploy (about 2 minutes, free)
 
-[![Deploy to Cloudflare](https://deploy.workers.cloudflare.com/button)](https://deploy.workers.cloudflare.com/?url=https://github.com/sunrisewestern/RunAnalyzer/tree/main/mcp-server)
+[![Deploy to Cloudflare](https://deploy.workers.cloudflare.com/button)](https://deploy.workers.cloudflare.com/?url=https://github.com/cxxtms/RunAnalyzer/tree/main/mcp-server)
 
 1. Click the button and sign in to Cloudflare (or create a free account).
 2. Keep the suggested names. Cloudflare creates the Worker, its D1 database and a KV namespace

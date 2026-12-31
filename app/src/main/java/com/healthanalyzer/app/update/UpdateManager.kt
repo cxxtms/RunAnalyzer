@@ -32,7 +32,7 @@ data class ReleaseInfo(
 
 /** Checks GitHub releases for a newer build and installs it. */
 object UpdateManager {
-    const val REPO = "sunrisewestern/Health-Analyzer"
+    const val REPO = "cxxtms/RunAnalyzer"
     const val RELEASES_PAGE = "https://github.com/$REPO/releases"
 
     private val http = OkHttpClient.Builder()
